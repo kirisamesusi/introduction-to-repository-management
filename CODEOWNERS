@@ -1,0 +1,4 @@
+# Core functionality - changes here should be rare!
+/src/app.py @kirisamesusi
+/src/backend/database.py @kirisamesusi
+
